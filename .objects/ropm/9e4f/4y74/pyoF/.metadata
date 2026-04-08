@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "pyoFKPTinkG3-R_R79A7-w",
+  "Reference": "TQAMLkXk7EOHIiLPO-fXJw/pyoFKPTinkG3-R_R79A7-w",
+  "ParentRef": "TQAMLkXk7EOHIiLPO-fXJw/4y74Slt4_k-aidsc0ygrPQ",
+  "Created": "2026-03-30T04:32:29.7792864Z",
+  "Updated": "2026-03-30T04:32:29.7792864Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

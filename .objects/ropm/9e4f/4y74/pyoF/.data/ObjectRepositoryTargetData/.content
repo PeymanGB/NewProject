@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ewa2VwrbgkypGAMZ3OfAaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="forms.cloud.microsoft/pages/responsepage.aspx" DesignTimeRectangle="700, 1178, 1524, 68" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-labelledby='QuestionId_rd38a5b0bbcf14ed3a3b1dc899f159c0b QuestionInfo_rd38a5b0bbcf14ed3a3b1dc899f159c0b' tag='INPUT' /&gt;" Guid="11a5a12c-3c03-4f96-a522-29e889d7ce2b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Untitled form' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="18cadd00fcff2ca08f28a56e2a6b9865.jpg" xmlns="">0z5Fo7Sgl2UmMKIOBG8qFYw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,146 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Sequence1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="argument1" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Sequence1_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Sequence1" sap:VirtualizedContainerService.HintSize="845,652" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Crude Oil Prices Today  OilPrice.com" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,629" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="7124a07d-564e-4d04-b0e9-2422dd97e8a4" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,434.5" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="OutPutResult" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NUITask AgentType="DOMBasedGPT41" DisplayName="ScreenPlay" sap:VirtualizedContainerService.HintSize="416,260" sap2010:WorkflowViewState.IdRef="NUITask_1" InteractionMode="SameAsCard" Result="[OutPutResult]" ScopeIdentifier="7124a07d-564e-4d04-b0e9-2422dd97e8a4" Version="V5">
+              <uix:NUITask.Prompt>
+                <scg:List x:TypeArguments="InArgument(x:String)" Capacity="4">
+                  <InArgument x:TypeArguments="x:String" xml:space="preserve">go and find 'Natural Gas' price and close any pop up windows by going to 'Oil Prices' and then 'Natural Gas' and then find the 'Open Price and '3 Month' percentage </InArgument>
+                </scg:List>
+              </uix:NUITask.Prompt>
+            </uix:NUITask>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,114.5" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[OutPutResult]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-13, -1813, 2906, 1826" BrowserType="Chrome" ContentHash="72V_wrMOaE2g6wNs31HIGA" IconBase64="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" InformativeScreenshot="efbb9a6b32411017148938d1cf671397.jpg" Reference="TQAMLkXk7EOHIiLPO-fXJw/NUr2ND_YHEiJ0Zwq_YsCGA" Selector="&lt;html app='chrome.exe' title='Crude Oil Prices Today | OilPrice.com' /&gt;" Url="https://oilprice.com/" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Crude Oil Prices Today  OilPrice.com",
+  "Type": "Screen",
+  "Id": "NUr2ND_YHEiJ0Zwq_YsCGA",
+  "Reference": "TQAMLkXk7EOHIiLPO-fXJw/NUr2ND_YHEiJ0Zwq_YsCGA",
+  "ParentRef": "TQAMLkXk7EOHIiLPO-fXJw/r49FphhWp0iVdeLMqnou7w",
+  "Created": "2026-03-30T12:58:14.7977289Z",
+  "Updated": "2026-03-30T12:58:14.7977289Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
